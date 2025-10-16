@@ -1,0 +1,6 @@
+employe_id = int(input("enter the id"))
+name = input("enter the name")
+salary = float(input("enter the salary"))
+print("employe is:",employe_id)
+print("name is :",name)
+print("salary is:",salary)
